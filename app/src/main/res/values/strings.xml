@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Comic Reader</string>
+    <string name="open_file">Open File</string>
+    <string name="no_comics">No Comics Yet</string>
+    <string name="tap_to_open">Tap the button below to open a comic file</string>
+    <string name="toggle_direction">Toggle Direction</string>
+    <string name="action_open_file">Open File</string>
+    <string name="error_loading">Error loading file</string>
+    <string name="page_indicator">Page %1$d of %2$d</string>
+</resources>
